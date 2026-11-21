@@ -3,68 +3,87 @@
 <head>
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
-  <title>Дарья Анненкова, PR-специалист</title>
-  <meta name="description" content="Дарья Анненкова (Монтенегро), PR-специалист: СМИ, блогеры и события для ресторанов, моды и культуры.">
-  <link rel="preconnect" href="https://api.fontshare.com" crossorigin>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://api.fontshare.com/v2/css?f[]=sentient@300,400&display=swap" rel="stylesheet">
-  <link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400&display=swap" rel="stylesheet">
-  <link rel="stylesheet" href="/styles.css">
+  <meta name="theme-color" content="#f5f2eb">
+  <title>Дарья Монтенегро — PR для ресторанов, моды и культуры</title>
+  <meta name="description" content="Дарья Монтенегро. PR для ресторанов, моды и культуры. Работа со СМИ и блогерами, мероприятия и гостевые списки. Проекты и контакты.">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23652b91'/%3E%3Cpath d='M6 23V9h4l6 8 6-8h4v14h-4v-8l-6 8-6-8v8z' fill='white'/%3E%3C/svg%3E">
+  <link rel="stylesheet" href="./styles.css">
 </head>
-<body>
+<body id="top">
   <a class="skip" href="#main">К содержимому</a>
-
-  <header class="nav">
-    <div class="container nav__in">
-      <a class="nav__brand" href="#top">Дарья Анненкова</a>
-      <nav class="nav__links" aria-label="Разделы">
-        <a href="#about">Обо мне</a>
-        <a href="#experience">Опыт</a>
-        <a href="#work">Работы</a>
-        <a href="#skills">Навыки</a>
-      </nav>
-      <a class="btn btn--sm" href="#contact">Связаться</a>
+  <header class="masthead">
+    <div class="wrap masthead-inner">
+      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">дм</span>Дарья Монтенегро</a>
+      <nav aria-label="Разделы сайта"><a href="#work">Работы</a><a href="#skills">Услуги</a><a href="#about">Обо мне</a><a href="#contact">Контакты</a></nav>
+      <a class="header-contact" href="https://t.me/D_Montenegro">Telegram <span aria-hidden="true">↗</span></a>
     </div>
   </header>
-
   <main id="main">
-    <section class="hero" id="top" data-shader="hero">
-      <canvas class="shader-canvas" aria-hidden="true"></canvas>
-      <div class="container hero__in">
-        <h1>Дарья Анненкова</h1>
-        <p class="lead hero__lead">PR-специалист: СМИ, блогеры и события для ресторанов, моды и культуры.</p>
-        <div class="hero__actions">
-          <a class="btn btn--light" href="#contact">Связаться</a>
-          <a class="link" href="#work">Смотреть работы</a>
+    <section class="poster" aria-labelledby="poster-name">
+      <div class="poster-art" aria-hidden="true"><canvas style="width:100%;height:100%" data-shader="poster"></canvas></div>
+      <div class="wrap poster-inner">
+        <div class="poster-title">
+          <p class="eyebrow"><i aria-hidden="true"></i> PR-специалист</p>
+          <h1 id="poster-name"><span>Дарья</span> <span>Монтенегро</span></h1>
         </div>
-        <p class="hero__hint">Двигайте курсор</p>
-      </div>
-    </section>
-
-    <section class="section" id="about">
-      <div class="container about">
-        <div class="slot slot--photo" data-slot="portrait" data-alt="Дарья Анненкова">
-          <img src="./photos/portrait.jpg" alt="Дарья Анненкова" loading="lazy">
-        </div>
-        <div class="about__text">
-          <h2>PR от стратегии до гостевого списка</h2>
-          <p class="lead">Работаю в PR с 2020 года: писала для Cosmopolitan, вела блогеров для UNIQLO, руководила PR-отделами в Hype Agency и Flario Group. Сейчас веду рестораны в Москве.</p>
-          <dl class="facts">
-            <div><dt class="num">7 лет</dt><dd>опыта в PR</dd></div>
-            <div><dt class="num">21</dt><dd>место работы и проект в резюме</dd></div>
-            <div><dt class="num">2</dt><dd>руководящие роли: Hype Agency и Flario Group</dd></div>
-            <div><dt class="num">25 лет</dt><dd>Дарья Анненкова (Монтенегро)</dd></div>
-          </dl>
+        <div class="poster-bottom">
+          <p class="specialty">PR для ресторанов,<br>моды и культуры</p>
+          <div class="poster-actions">
+            <a class="button" href="https://t.me/D_Montenegro">Обсудить проект <span aria-hidden="true">↗</span></a>
+            <a class="text-link" href="#work">Смотреть работы <span aria-hidden="true">↓</span></a>
+          </div>
         </div>
       </div>
     </section>
 
-    <section class="section section--tint" id="experience">
-      <div class="container split">
-        <h2>Работала в проектах</h2>
-        <div class="split__body">
-          <ol class="ruled jobs">
+    <section class="work section-pad" id="work" aria-labelledby="work-heading">
+      <div class="wrap">
+        <h2 id="work-heading">Избранные работы</h2>
+        <div class="projects">
+          <details class="project" id="work-noa">
+            <summary><span class="category"><i aria-hidden="true"></i>Рестораны</span><span class="project-name">Ресторан НОА</span><span class="contribution">Составляла медиаплан, писала пресс-релизы, работала с блогерами и вела гостевой список.</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail"><p class="meta">Июнь — ноябрь 2026</p><div><h3>PR-менеджер, Москва</h3><p>Вела коммуникации ресторана со СМИ и инфлюенсерами. Параллельно работала с проектом «Мята Platinum Событие».</p></div></div>
+          </details>
+          <details class="project" id="work-uniqlo">
+            <summary><span class="category"><i aria-hidden="true"></i>Мода</span><span class="project-name">UNIQLO <small>Проект RSVP</small></span><span class="contribution">Подбирала блогеров, вела интеграции и анализировала их результаты.</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail"><p class="meta">Март — декабрь 2020</p><div><h3>Менеджер по работе с блогерами</h3><p>В команде RSVP отвечала за медиаплан проекта UNIQLO, поиск блогеров и аналитику размещений.</p></div></div>
+          </details>
+          <details class="project" id="work-fest">
+            <summary><span class="category"><i aria-hidden="true"></i>Культура</span><span class="project-name">ДУША Фест</span><span class="contribution">Разрабатывала PR-стратегию фестиваля со старта, работала с партнёрами и СМИ.</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail"><p class="meta">Май — октябрь 2024</p><div><h3>Менеджер по маркетингу и PR</h3><p>Занималась партнёрствами и коммуникацией с редакциями, собирала публикации о фестивале.</p></div></div>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="services section-pad" id="skills" aria-labelledby="services-heading">
+      <canvas style="width:100%;height:100%" data-shader="services" aria-hidden="true"></canvas>
+      <div class="wrap">
+        <h2 id="services-heading">Чем могу помочь</h2>
+        <div class="service-layout">
+          <div class="modes" hidden aria-label="Направления PR">
+            <button id="tab-media" aria-controls="panel-media">СМИ</button>
+            <button id="tab-bloggers" aria-controls="panel-bloggers">Блогеры</button>
+            <button id="tab-events" aria-controls="panel-events">События</button>
+          </div>
+          <div class="panels">
+            <div class="panel" id="panel-media"><h3>Работа с редакциями</h3><p>Составляю медиаплан, нахожу инфоповоды и пишу пресс-релизы. Договариваюсь с изданиями и собираю вышедшие публикации.</p><a class="service-link" href="#work-noa">Посмотреть проект НОА <span aria-hidden="true">↗</span></a></div>
+            <div class="panel" id="panel-bloggers"><h3>Интеграции с блогерами</h3><p>Подбираю авторов под задачу бренда, договариваюсь о формате и бартере. Сопровождаю выход материалов и анализирую размещения.</p><a class="service-link" href="#work-uniqlo">Посмотреть проект UNIQLO <span aria-hidden="true">↗</span></a></div>
+            <div class="panel" id="panel-events"><h3>Коммуникации для событий</h3><p>Готовлю анонсы, работаю с партнёрами и СМИ. Веду гостевые списки, организую пресс-туры и собираю публикации после события.</p><a class="service-link" href="#work-fest">Посмотреть проект ДУША Фест <span aria-hidden="true">↗</span></a></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="about section-pad" id="about" aria-labelledby="about-heading">
+      <div class="wrap">
+        <div class="bio">
+          <figure><img src="./photos/portrait.jpg" alt="Дарья Монтенегро" width="591" height="1024" loading="lazy"></figure>
+          <div class="bio-text"><p class="eyebrow"><i aria-hidden="true"></i> Обо мне</p><h2 id="about-heading">Дарья<br>Монтенегро</h2><p class="bio-lead">Работаю в PR с 2020 года.</p><p>Писала о моде и красоте для Cosmopolitan, работала с блогерами для UNIQLO в команде RSVP. Руководила PR-отделами в Hype Agency и Flario Group.</p><p>В ресторанных проектах веду медиаплан и работу со СМИ, приглашаю блогеров и собираю гостей на события.</p></div>
+        </div>
+        <details class="cv" id="experience">
+          <summary><span>Опыт и инструменты</span><span class="meta">Полное CV</span><span class="plus" aria-hidden="true"></span></summary>
+          <ol class="jobs">
             <li class="job">
               <p class="job__when">с июня по ноябрь 2026</p>
               <div class="job__who"><h3>Ресторан НОА</h3><p class="job__role">PR-менеджер, Москва</p></div>
@@ -76,14 +95,59 @@
               <p class="job__what">PR-стратегия, цели и KPI для каждой активности, бартер и мероприятия.</p>
             </li>
             <li class="job">
+              <p class="job__when">с июля по август 2026</p>
+              <div class="job__who"><h3>Pomme Verte</h3><p class="job__role">PR-менеджер, проектная работа</p></div>
+              <p class="job__what">Медиаплан, инфлюенсеры, мероприятия, guest management.</p>
+            </li>
+            <li class="job">
+              <p class="job__when">с января по май 2026</p>
+              <div class="job__who"><h3>Гастробар «Виновные»</h3><p class="job__role">PR-менеджер</p></div>
+              <p class="job__what">Концепт, инфоповоды к запускам, база гастрокритиков, дегустации.</p>
+            </li>
+            <li class="job">
               <p class="job__when">с октября 2025 по май 2026</p>
               <div class="job__who"><h3>Dry&amp;Wet</h3><p class="job__role">PR-специалист, Москва</p></div>
               <p class="job__what">PR-стратегия, медиа и лидеры мнений. Параллельно вела проект «Шотошная Двойка».</p>
             </li>
             <li class="job">
+              <p class="job__when">с апреля 2025 по май 2026</p>
+              <div class="job__who"><h3>Revlon Professional</h3><p class="job__role">PR-агент, Белгород</p></div>
+              <p class="job__what">PR-стратегия, отчётность, инфлюенс-маркетинг.</p>
+            </li>
+            <li class="job">
+              <p class="job__when">с сентября по ноябрь 2025</p>
+              <div class="job__who"><h3>Kirill Karavaev x SlovoDna</h3><p class="job__role">PR-специалист</p></div>
+              <p class="job__what">Презентация книги «Фантазёр» и анонс приложения SDay: мероприятие и guest management.</p>
+            </li>
+            <li class="job">
+              <p class="job__when">с июля по октябрь 2025</p>
+              <div class="job__who"><h3>revenge</h3><p class="job__role">PR-менеджер</p></div>
+              <p class="job__what">Событие, guest management, рассылка по блогерам.</p>
+            </li>
+            <li class="job">
+              <p class="job__when">с октября 2024 по сентябрь 2025</p>
+              <div class="job__who"><h3>Дом Фарфора</h3><p class="job__role">Специалист по связям с общественностью, Москва</p></div>
+              <p class="job__what">PR-стратегия, СМИ, блогеры, бартер. Сейчас эпизодическое сотрудничество.</p>
+            </li>
+            <li class="job">
               <p class="job__when">с сентября 2024 по июнь 2025</p>
               <div class="job__who"><h3>Flario Group</h3><p class="job__role">Руководитель PR-отдела, Минск</p></div>
               <p class="job__what">Стратегия для Москвы, Минска и регионов, найм в команду, кризис-менеджмент.</p>
+            </li>
+            <li class="job">
+              <p class="job__when">с января по март 2025</p>
+              <div class="job__who"><h3>UNOde50</h3><p class="job__role">PR-специалист, Краснодар</p></div>
+              <p class="job__what">Мероприятия и guest management.</p>
+            </li>
+            <li class="job">
+              <p class="job__when">с октября 2024 по январь 2025</p>
+              <div class="job__who"><h3>DEEP INSIDE</h3><p class="job__role">PR-менеджер, Санкт-Петербург</p></div>
+              <p class="job__what">Организация выставки в Санкт-Петербурге, партнёры, кросс-промо.</p>
+            </li>
+            <li class="job">
+              <p class="job__when">с апреля по октябрь 2024</p>
+              <div class="job__who"><h3>U’FASHION</h3><p class="job__role">PR-специалист, Екатеринбург</p></div>
+              <p class="job__what">PR-стратегия, пресс-туры, информационное партнёрство.</p>
             </li>
             <li class="job">
               <p class="job__when">с мая по октябрь 2024</p>
@@ -95,129 +159,51 @@
               <div class="job__who"><h3>Hype Agency</h3><p class="job__role">Руководитель PR-департамента, Москва</p></div>
               <p class="job__what">Новый бизнес и привлечение клиентов, хантинг блогеров, радио, ТВ и YouTube.</p>
             </li>
+            <li class="job">
+              <p class="job__when">с апреля 2023 по апрель 2024</p>
+              <div class="job__who"><h3>Красная Строка, РА</h3><p class="job__role">Внештатный PR-специалист, Санкт-Петербург</p></div>
+              <p class="job__what">Проекты: Магнат, Лесной бальзам, фестиваль «Горизонт».</p>
+            </li>
+            <li class="job">
+              <p class="job__when">с января по октябрь 2022</p>
+              <div class="job__who"><h3>PR CODE</h3><p class="job__role">PR-специалист</p></div>
+              <p class="job__what">Личный PR артистов, экспертов и блогеров.</p>
+            </li>
+            <li class="job">
+              <p class="job__when">с сентября 2021 по январь 2022</p>
+              <div class="job__who"><h3>Mert PR</h3><p class="job__role">PR-специалист</p></div>
+              <p class="job__what">Личный PR артистов, экспертов и блогеров.</p>
+            </li>
+            <li class="job">
+              <p class="job__when">с мая по сентябрь 2021</p>
+              <div class="job__who"><h3>Louder</h3><p class="job__role">Менеджер по работе с блогерами, Москва</p></div>
+              <p class="job__what">Начинала стажёром, перешла в штат. Интеграции в Instagram, Telegram, VK, YouTube.</p>
+            </li>
+            <li class="job">
+              <p class="job__when">с июня 2020 по июнь 2021</p>
+              <div class="job__who"><h3>Cosmopolitan</h3><p class="job__role">Автор fashion- и beauty-статей, внештатно</p></div>
+              <p class="job__what">Лонгриды, новости, обзоры, контент-план.</p>
+            </li>
+            <li class="job">
+              <p class="job__when">с марта по декабрь 2020</p>
+              <div class="job__who"><h3>RSVP, проект UNIQLO</h3><p class="job__role">Менеджер по работе с блогерами</p></div>
+              <p class="job__what">Медиаплан, поиск блогеров, интеграции, аналитика.</p>
+            </li>
           </ol>
-
-          <div class="logos-block">
-            <p class="logos__caption">Дополнение к опыту выше</p>
-            <div class="logos" role="img" aria-label="Компании и проекты, с которыми работала Дарья">
-              <div class="logos__row"><ul class="logos__track"><li class="logos__item"><img src="/logos/noa.svg" alt="" loading="lazy" onerror="this.remove()"><span>Ресторан НОА</span></li><li class="logos__item"><img src="/logos/rushev.svg" alt="" loading="lazy" onerror="this.remove()"><span>Rushev</span></li><li class="logos__item"><img src="/logos/drywet.svg" alt="" loading="lazy" onerror="this.remove()"><span>Dry&amp;Wet</span></li><li class="logos__item"><img src="/logos/flario.svg" alt="" loading="lazy" onerror="this.remove()"><span>Flario Group</span></li><li class="logos__item"><img src="/logos/dushafest.svg" alt="" loading="lazy" onerror="this.remove()"><span>ДУША Фест</span></li><li class="logos__item"><img src="/logos/hype.svg" alt="" loading="lazy" onerror="this.remove()"><span>Hype Agency</span></li><li class="logos__item"><img src="/logos/pommeverte.svg" alt="" loading="lazy" onerror="this.remove()"><span>Pomme Verte</span></li></ul><ul class="logos__track" aria-hidden="true"><li class="logos__item"><img src="/logos/noa.svg" alt="" loading="lazy" onerror="this.remove()"><span>Ресторан НОА</span></li><li class="logos__item"><img src="/logos/rushev.svg" alt="" loading="lazy" onerror="this.remove()"><span>Rushev</span></li><li class="logos__item"><img src="/logos/drywet.svg" alt="" loading="lazy" onerror="this.remove()"><span>Dry&amp;Wet</span></li><li class="logos__item"><img src="/logos/flario.svg" alt="" loading="lazy" onerror="this.remove()"><span>Flario Group</span></li><li class="logos__item"><img src="/logos/dushafest.svg" alt="" loading="lazy" onerror="this.remove()"><span>ДУША Фест</span></li><li class="logos__item"><img src="/logos/hype.svg" alt="" loading="lazy" onerror="this.remove()"><span>Hype Agency</span></li><li class="logos__item"><img src="/logos/pommeverte.svg" alt="" loading="lazy" onerror="this.remove()"><span>Pomme Verte</span></li></ul></div>
-              <div class="logos__row logos__row--rev"><ul class="logos__track"><li class="logos__item"><img src="/logos/vinovnye.svg" alt="" loading="lazy" onerror="this.remove()"><span>Гастробар «Виновные»</span></li><li class="logos__item"><img src="/logos/revlon.svg" alt="" loading="lazy" onerror="this.remove()"><span>Revlon Professional</span></li><li class="logos__item"><img src="/logos/slovodna.svg" alt="" loading="lazy" onerror="this.remove()"><span>Kirill Karavaev x SlovoDna</span></li><li class="logos__item"><img src="/logos/revenge.svg" alt="" loading="lazy" onerror="this.remove()"><span>revenge</span></li><li class="logos__item"><img src="/logos/domfarfora.svg" alt="" loading="lazy" onerror="this.remove()"><span>Дом Фарфора</span></li><li class="logos__item"><img src="/logos/unode50.svg" alt="" loading="lazy" onerror="this.remove()"><span>UNOde50</span></li><li class="logos__item"><img src="/logos/deepinside.svg" alt="" loading="lazy" onerror="this.remove()"><span>DEEP INSIDE</span></li></ul><ul class="logos__track" aria-hidden="true"><li class="logos__item"><img src="/logos/vinovnye.svg" alt="" loading="lazy" onerror="this.remove()"><span>Гастробар «Виновные»</span></li><li class="logos__item"><img src="/logos/revlon.svg" alt="" loading="lazy" onerror="this.remove()"><span>Revlon Professional</span></li><li class="logos__item"><img src="/logos/slovodna.svg" alt="" loading="lazy" onerror="this.remove()"><span>Kirill Karavaev x SlovoDna</span></li><li class="logos__item"><img src="/logos/revenge.svg" alt="" loading="lazy" onerror="this.remove()"><span>revenge</span></li><li class="logos__item"><img src="/logos/domfarfora.svg" alt="" loading="lazy" onerror="this.remove()"><span>Дом Фарфора</span></li><li class="logos__item"><img src="/logos/unode50.svg" alt="" loading="lazy" onerror="this.remove()"><span>UNOde50</span></li><li class="logos__item"><img src="/logos/deepinside.svg" alt="" loading="lazy" onerror="this.remove()"><span>DEEP INSIDE</span></li></ul></div>
-              <div class="logos__row logos__row--slow"><ul class="logos__track"><li class="logos__item"><img src="/logos/ufashion.svg" alt="" loading="lazy" onerror="this.remove()"><span>U’FASHION</span></li><li class="logos__item"><img src="/logos/krasnayastroka.svg" alt="" loading="lazy" onerror="this.remove()"><span>Красная Строка, РА</span></li><li class="logos__item"><img src="/logos/prcode.svg" alt="" loading="lazy" onerror="this.remove()"><span>PR CODE</span></li><li class="logos__item"><img src="/logos/mertpr.svg" alt="" loading="lazy" onerror="this.remove()"><span>Mert PR</span></li><li class="logos__item"><img src="/logos/louder.svg" alt="" loading="lazy" onerror="this.remove()"><span>Louder</span></li><li class="logos__item"><img src="/logos/cosmopolitan.svg" alt="" loading="lazy" onerror="this.remove()"><span>Cosmopolitan</span></li><li class="logos__item"><img src="/logos/uniqlo.svg" alt="" loading="lazy" onerror="this.remove()"><span>RSVP, проект UNIQLO</span></li></ul><ul class="logos__track" aria-hidden="true"><li class="logos__item"><img src="/logos/ufashion.svg" alt="" loading="lazy" onerror="this.remove()"><span>U’FASHION</span></li><li class="logos__item"><img src="/logos/krasnayastroka.svg" alt="" loading="lazy" onerror="this.remove()"><span>Красная Строка, РА</span></li><li class="logos__item"><img src="/logos/prcode.svg" alt="" loading="lazy" onerror="this.remove()"><span>PR CODE</span></li><li class="logos__item"><img src="/logos/mertpr.svg" alt="" loading="lazy" onerror="this.remove()"><span>Mert PR</span></li><li class="logos__item"><img src="/logos/louder.svg" alt="" loading="lazy" onerror="this.remove()"><span>Louder</span></li><li class="logos__item"><img src="/logos/cosmopolitan.svg" alt="" loading="lazy" onerror="this.remove()"><span>Cosmopolitan</span></li><li class="logos__item"><img src="/logos/uniqlo.svg" alt="" loading="lazy" onerror="this.remove()"><span>RSVP, проект UNIQLO</span></li></ul></div>
-            </div>
-          </div>
-
-          <details class="more">
-            <summary>Подробнее об остальных проектах</summary>
-            <ol class="ruled jobs jobs--compact">
-              <li class="job"><p class="job__when">с июля по август 2026</p><div class="job__who"><h3>Pomme Verte</h3><p class="job__role">PR-менеджер, проектная работа</p></div><p class="job__what">Медиаплан, инфлюенсеры, мероприятия, guest management.</p></li>
-              <li class="job"><p class="job__when">с января по май 2026</p><div class="job__who"><h3>Гастробар «Виновные»</h3><p class="job__role">PR-менеджер</p></div><p class="job__what">Концепт, инфоповоды к запускам, база гастрокритиков, дегустации.</p></li>
-              <li class="job"><p class="job__when">с апреля 2025 по май 2026</p><div class="job__who"><h3>Revlon Professional</h3><p class="job__role">PR-агент, Белгород</p></div><p class="job__what">PR-стратегия, отчётность, инфлюенс-маркетинг.</p></li>
-              <li class="job"><p class="job__when">с сентября по ноябрь 2025</p><div class="job__who"><h3>Kirill Karavaev x SlovoDna</h3><p class="job__role">PR-специалист</p></div><p class="job__what">Презентация книги «Фантазёр» и анонс приложения SDay: мероприятие и guest management.</p></li>
-              <li class="job"><p class="job__when">с июля по октябрь 2025</p><div class="job__who"><h3>revenge</h3><p class="job__role">PR-менеджер</p></div><p class="job__what">Событие, guest management, рассылка по блогерам.</p></li>
-              <li class="job"><p class="job__when">с октября 2024 по сентябрь 2025</p><div class="job__who"><h3>Дом Фарфора</h3><p class="job__role">Специалист по связям с общественностью, Москва</p></div><p class="job__what">PR-стратегия, СМИ, блогеры, бартер. Сейчас эпизодическое сотрудничество.</p></li>
-              <li class="job"><p class="job__when">с января по март 2025</p><div class="job__who"><h3>UNOde50</h3><p class="job__role">PR-специалист, Краснодар</p></div><p class="job__what">Мероприятия и guest management.</p></li>
-              <li class="job"><p class="job__when">с октября 2024 по январь 2025</p><div class="job__who"><h3>DEEP INSIDE</h3><p class="job__role">PR-менеджер, Санкт-Петербург</p></div><p class="job__what">Организация выставки в Санкт-Петербурге, партнёры, кросс-промо.</p></li>
-              <li class="job"><p class="job__when">с апреля по октябрь 2024</p><div class="job__who"><h3>U’FASHION</h3><p class="job__role">PR-специалист, Екатеринбург</p></div><p class="job__what">PR-стратегия, пресс-туры, информационное партнёрство.</p></li>
-              <li class="job"><p class="job__when">с апреля 2023 по апрель 2024</p><div class="job__who"><h3>Красная Строка, РА</h3><p class="job__role">Внештатный PR-специалист, Санкт-Петербург</p></div><p class="job__what">Проекты: Магнат, Лесной бальзам, фестиваль «Горизонт».</p></li>
-              <li class="job"><p class="job__when">с января по октябрь 2022</p><div class="job__who"><h3>PR CODE</h3><p class="job__role">PR-специалист</p></div><p class="job__what">Личный PR артистов, экспертов и блогеров.</p></li>
-              <li class="job"><p class="job__when">с сентября 2021 по январь 2022</p><div class="job__who"><h3>Mert PR</h3><p class="job__role">PR-специалист</p></div><p class="job__what">Личный PR артистов, экспертов и блогеров.</p></li>
-              <li class="job"><p class="job__when">с мая по сентябрь 2021</p><div class="job__who"><h3>Louder</h3><p class="job__role">Менеджер по работе с блогерами, Москва</p></div><p class="job__what">Начинала стажёром, перешла в штат. Интеграции в Instagram, Telegram, VK, YouTube.</p></li>
-              <li class="job"><p class="job__when">с июня 2020 по июнь 2021</p><div class="job__who"><h3>Cosmopolitan</h3><p class="job__role">Автор fashion- и beauty-статей, внештатно</p></div><p class="job__what">Лонгриды, новости, обзоры, контент-план.</p></li>
-              <li class="job"><p class="job__when">с марта по декабрь 2020</p><div class="job__who"><h3>RSVP, проект UNIQLO</h3><p class="job__role">Менеджер по работе с блогерами</p></div><p class="job__what">Медиаплан, поиск блогеров, интеграции, аналитика.</p></li>
-            </ol>
-          </details>
-        </div>
+          <div class="tools"><h3>Инструменты</h3><p>1С, WordPress, Яндекс.Вордстат, Grafana, фотобанки Getty и Shutterstock, Яндекс.Дзен, Instagram, Telegram, VK и YouTube.</p></div>
+        </details>
       </div>
     </section>
 
-    <section class="section" id="work">
-      <div class="container">
-        <div class="work__head">
-          <h2>Работы</h2>
-        </div>
-        <ul class="cards">
-          <li class="card" data-card>
-            <div class="slot slot--project" data-slot="project-1" data-alt="Проект 01"><span class="slot__cap">Место для проекта</span></div>
-            <h3>Название проекта 01</h3>
-            <p class="card__role">PR-стратегия и медиаплан</p>
-          </li>
-          <li class="card" data-card>
-            <div class="slot slot--project" data-slot="project-2" data-alt="Проект 02"><span class="slot__cap">Место для проекта</span></div>
-            <h3>Название проекта 02</h3>
-            <p class="card__role">Мероприятие и guest management</p>
-          </li>
-          <li class="card" data-card>
-            <div class="slot slot--project" data-slot="project-3" data-alt="Проект 03"><span class="slot__cap">Место для проекта</span></div>
-            <h3>Название проекта 03</h3>
-            <p class="card__role">Инфлюенс-маркетинг и бартер</p>
-          </li>
-          <li class="card" data-card>
-            <div class="slot slot--project" data-slot="project-4" data-alt="Проект 04"><span class="slot__cap">Место для проекта</span></div>
-            <h3>Название проекта 04</h3>
-            <p class="card__role">Фестиваль и партнёрства</p>
-          </li>
-        </ul>
+    <footer class="contact" id="contact">
+      <div class="wrap">
+        <p class="eyebrow"><i aria-hidden="true"></i> Контакты</p>
+        <h2>Обсудим ваш проект?</h2>
+        <div class="contact-links"><a class="button" href="https://t.me/D_Montenegro">Обсудить проект <span aria-hidden="true">↗</span></a><a href="mailto:d-montenegro@bk.ru">d-montenegro@bk.ru</a><a href="tel:+79035827497">+7 (903) 582-74-97</a></div>
+        <div class="signoff"><span>Дарья Монтенегро</span><a href="#top">Наверх ↑</a></div>
       </div>
-    </section>
-
-    <section class="section section--tint" id="skills">
-      <div class="container split">
-        <h2>Навыки и инструменты</h2>
-        <div class="split__body skills">
-          <div>
-            <h3>Что делаю</h3>
-            <ul class="ruled list">
-              <li>Медиаплан и работа с изданиями</li>
-              <li>Пресс-релизы, новости, лонгриды</li>
-              <li>Инфлюенс-маркетинг и бартер</li>
-              <li>Мероприятия и пресс-туры</li>
-              <li>Guest management под ключ</li>
-              <li>Кризис-менеджмент и репутация</li>
-              <li>Отчётность и KPI</li>
-              <li>Найм в команду вместе с HR</li>
-            </ul>
-          </div>
-          <div>
-            <h3>Инструменты</h3>
-            <ul class="ruled list">
-              <li>1С</li>
-              <li>WordPress</li>
-              <li>Яндекс.Вордстат</li>
-              <li>Grafana</li>
-              <li>Фотобанки Getty, Shutterstock и другие</li>
-              <li>Яндекс.Дзен</li>
-              <li>Instagram, Telegram, VK, YouTube</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-    </section>
-
-    <section class="contact" id="contact" data-shader="contact">
-      <canvas class="shader-canvas" aria-hidden="true"></canvas>
-      <div class="contact__in">
-        <p class="lead contact__ask">Расскажу, как PR поможет вашему месту, бренду или событию.</p>
-        <h2><a class="contact__cta" href="https://t.me/D_Montenegro" rel="noopener">Напишите мне<span class="contact__line" aria-hidden="true"></span></a></h2>
-      </div>
-      <div class="contact__foot">
-        <ul class="contact__list">
-          <li><a href="tel:+79035827497">+7 (903) 582-74-97</a></li>
-          <li><a href="mailto:d-montenegro@bk.ru">d-montenegro@bk.ru</a></li>
-          <li><a href="https://t.me/D_Montenegro" rel="noopener">@D_Montenegro</a></li>
-        </ul>
-      </div>
-    </section>
+    </footer>
   </main>
-
-  <footer class="foot">
-    <div class="container foot__in">
-      <p class="foot__name">Дарья Анненкова (Монтенегро), PR-специалист</p>
-      <a class="link" href="#top">Наверх</a>
-    </div>
-  </footer>
-
-  <script type="module" src="/main.js"></script>
-  <script>window.hallmarkSlots = (m) => { for (const [k, v] of Object.entries(m)) { const s = document.querySelector(`[data-slot="${k}"]`); if (!s) continue; const im = new Image(); im.src = typeof v === 'string' ? v : v.src; im.alt = (typeof v === 'object' && v.alt) || s.dataset.alt || ''; s.querySelectorAll(':scope > img').forEach((o) => o.remove()); s.prepend(im); } };
-  document.querySelectorAll('[data-slot] img').forEach((i) => { if (i.complete && !i.naturalWidth) i.remove(); else i.addEventListener('error', () => i.remove(), { once: true }); });</script>
+  <script type="module" src="./main.js"></script>
 </body>
 </html>

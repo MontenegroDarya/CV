@@ -1,165 +1,178 @@
-import { createShader } from 'shaders/js';
+const motion = matchMedia('(prefers-reduced-motion: reduce)');
+const desktopTabs = matchMedia('(min-width: 651px)');
+const list = document.querySelector('.modes');
+const tabs = [...list.querySelectorAll('button')];
+const panels = tabs.map(tab => document.getElementById(tab.getAttribute('aria-controls')));
+const services = document.querySelector('.services');
+const palettes = [
+  ['#734258', '#1e1123', '#25141c', '#453041', '#20181d'],
+  ['#4e507f', '#171426', '#1d1835', '#38354b', '#1b1728'],
+  ['#566e62', '#0e1d1b', '#20271e', '#323c35', '#17201d'],
+];
+let selected = 0;
+let serviceShader;
+let displayed = palettes[0];
+let tween = 0;
 
-// Shader presets are exported from Shaders Pro (MCP), vanilla JS format.
-// Pro is only needed to export; the runtime package `shaders` is MIT.
-// Placeholder for a Pro key, if ever required: VITE_SHADERS_PRO_KEY (see .env.example). Not used at runtime.
-
-const MAX_ACTIVE = 3;
-
-const reduced = matchMedia('(prefers-reduced-motion: reduce)').matches;
-const finePointer = matchMedia('(hover: hover) and (pointer: fine)').matches;
-const weak =
-  (navigator.deviceMemory && navigator.deviceMemory <= 4) ||
-  (navigator.hardwareConcurrency && navigator.hardwareConcurrency <= 2) ||
-  (navigator.connection && navigator.connection.saveData);
-const canShade = 'gpu' in navigator && !reduced && !weak;
-
-const presets = {
-  // Hero: the cursor trail. At rest, a near-black gradient. The trail reveals the warm field.
-  hero: {
-    components: [
-      { type: 'DotGrid', id: 'trailDots', props: { density: 40, dotSize: { type: 'map', source: 'trailFlow', channel: 'alpha', inputMin: 0, inputMax: 1, outputMin: 0, outputMax: 1 }, twinkle: 0.9, visible: false } },
-      { type: 'ChromaFlow', id: 'trailFlow', props: { intensity: 1.4, radius: 2.9, visible: false } },
-      { type: 'LinearGradient', id: 'hero-ground', props: { colorA: '#3a2a22', colorB: '#241812', colorSpace: 'oklch', start: { x: 0, y: 1 }, end: { x: 1, y: 0 } } },
-      { type: 'LinearGradient', id: 'hero-reveal', props: { colorA: '#e66047', colorB: '#e66047', colorSpace: 'oklch', start: { x: 0, y: 1 }, end: { x: 1, y: 0 }, maskSource: 'trailDots' } },
-      { type: 'CursorRipples', id: 'hero-ripples', props: {} },
-      { type: 'FilmGrain', id: 'hero-grain', props: { strength: 0.1 } },
-    ],
-    options: { toneMapping: 'aces' },
-  },
-  // Contact: the warm field that used to fill the hero, Run palette, always on.
-  contact: {
-    components: [
-      {
-        type: 'Group',
-        id: 'contact-field',
-        children: [
-          {
-            type: 'MultiPointGradient',
-            id: 'contact-gradient',
-            props: {
-              colorA: '#e66047',
-              colorB: '#2b0912',
-              colorC: '#2e0d04',
-              colorD: '#4a3a38',
-              colorE: '#2b1512',
-              positionA: { x: 0, y: 0 },
-              positionB: { x: 0.71, y: 0.06 },
-              positionC: { x: 0.26, y: 0.73 },
-              positionD: { x: 1, y: 1 },
-            },
-          },
-          { type: 'WaveDistortion', id: 'contact-wave', props: { angle: 21, speed: 2, strength: 0.4, visible: true } },
-        ],
-      },
-      { type: 'FilmGrain', id: 'contact-grain', props: { strength: 0.1, visible: true } },
-    ],
-    options: { toneMapping: 'aces' },
-  },
-  // Project cards on hover: Afternoon Sunlight 3, recoloured to the warm paper palette, with the contact block's grain.
-  card: {
-    components: [
-      { type: 'Blob', id: 'card-mask', props: { center: { x: 0.53, y: 0.97 }, colorA: '#000000', colorB: '#000000', size: 0.9, softness: 1.5, speed: 0.8, visible: false } },
-      { type: 'SolidColor', id: 'card-bg', props: { color: '#e6ddd1' } },
-      { type: 'WorleyNoise', id: 'card-light', props: { colorA: '#b9a998', colorB: '#fcf7ef', contrast: 0.55, lacunarity: 2.3, maskSource: 'card-mask', mode: 'f2MinusF1', octaves: 2, persistence: 1, scale: 2.5, seed: 33, speed: 2.2 } },
-      { type: 'LinearBlur', id: 'card-blur', props: { angle: 211, intensity: 500 } },
-      { type: 'ChromaticAberration', id: 'card-ca', props: { strength: 0.15 } },
-      { type: 'FilmGrain', id: 'card-grain', props: { strength: 0.05 } },
-    ],
-    options: {},
-  },
-};
-
-let active = 0;
-const instances = new Map();
-const visibleNow = new Set();
-
-async function mount(el, name) {
-  if (instances.has(el) || active >= MAX_ACTIVE) return;
-  const canvas = el.querySelector('canvas');
-  active += 1;
-  instances.set(el, null);
-  try {
-    const p = presets[name];
-    const inst = await createShader(canvas, { components: structuredClone(p.components) }, p.options);
-    instances.set(el, inst);
-    if (!visibleNow.has(el)) inst.pause();
-  } catch (e) {
-    instances.delete(el);
-    active -= 1;
-    console.warn('Shader disabled, static fallback stays:', e);
-  }
+function gradientProps(colors) {
+  return Object.fromEntries(colors.map((color, i) => ['color' + 'ABCDE'[i], color]));
 }
 
-if (canShade) {
-  const io = new IntersectionObserver((entries) => {
-    for (const en of entries) {
-      const el = en.target;
-      if (en.isIntersecting) {
-        visibleNow.add(el);
-        const inst = instances.get(el);
-        if (inst) inst.resume();
-        else if (!instances.has(el)) mount(el, el.dataset.shader);
-      } else {
-        visibleNow.delete(el);
-        const inst = instances.get(el);
-        if (inst) inst.pause();
-      }
-    }
-  }, { rootMargin: '80px', threshold: 0.02 });
-  document.querySelectorAll('[data-shader]').forEach((el) => io.observe(el));
+function mixColor(from, to, amount) {
+  let hex = '#';
+  for (const start of [1, 3, 5]) {
+    const a = parseInt(from.slice(start, start + 2), 16);
+    const b = parseInt(to.slice(start, start + 2), 16);
+    hex += Math.round(a + (b - a) * amount).toString(16).padStart(2, '0');
+  }
+  return hex;
+}
 
-  document.addEventListener('visibilitychange', () => {
-    for (const [el, inst] of instances) {
-      if (!inst) continue;
-      if (document.hidden) inst.pause();
-      else if (visibleNow.has(el)) inst.resume();
-    }
+function showPalette(colors) {
+  displayed = colors;
+  services.style.setProperty('--glow', colors[0]);
+  serviceShader?.update('mode-colors', gradientProps(colors));
+}
+
+function settlePalette() {
+  cancelAnimationFrame(tween);
+  showPalette(palettes[selected]);
+}
+
+function changePalette() {
+  cancelAnimationFrame(tween);
+  if (motion.matches || document.hidden) return settlePalette();
+  const from = displayed;
+  const to = palettes[selected];
+  const start = performance.now();
+  function frame(now) {
+    const t = Math.min((now - start) / 900, 1);
+    const eased = t * t * (3 - 2 * t);
+    showPalette(from.map((color, i) => mixColor(color, to[i], eased)));
+    if (t < 1) tween = requestAnimationFrame(frame);
+  }
+  tween = requestAnimationFrame(frame);
+}
+
+function selectTab(index) {
+  const changed = selected !== index;
+  selected = index;
+  tabs.forEach((tab, i) => {
+    tab.setAttribute('aria-selected', String(index === i));
+    tab.tabIndex = index === i ? 0 : -1;
+    panels[i].hidden = index !== i;
   });
-
-  // Hover shader on project cards: one live at a time, created on enter, destroyed on leave.
-  if (finePointer) {
-    document.querySelectorAll('[data-card]').forEach((card) => {
-      const slot = card.querySelector('.slot');
-      let token = 0;
-      let inst = null;
-      let canvas = null;
-      const stop = () => {
-        token += 1;
-        if (canvas) canvas.classList.remove('is-on');
-        slot.classList.remove('is-live');
-        const c = canvas, i = inst;
-        canvas = null; inst = null;
-        if (i) { i.destroy(); active -= 1; }
-        if (c) setTimeout(() => c.remove(), 420);
-      };
-      card.addEventListener('pointerenter', async () => {
-        if (active >= MAX_ACTIVE || slot.querySelector('img')) return;
-        const my = ++token;
-        active += 1;
-        canvas = document.createElement('canvas');
-        canvas.className = 'shader-canvas';
-        canvas.setAttribute('aria-hidden', 'true');
-        slot.prepend(canvas);
-        const mine = canvas;
-        try {
-          const p = presets.card;
-          const made = await createShader(mine, { components: structuredClone(p.components) }, p.options);
-          if (my !== token) { made.destroy(); return; }
-          inst = made;
-          mine.classList.add('is-on');
-          slot.classList.add('is-live');
-        } catch (e) {
-          active -= 1;
-          mine.remove();
-          canvas = null;
-        }
-      });
-      card.addEventListener('pointerleave', () => {
-        const wasPending = canvas && !inst;
-        if (wasPending) { token += 1; active -= 1; canvas.remove(); canvas = null; return; }
-        stop();
-      });
-    });
-  }
+  if (changed) changePalette();
 }
+
+function orientTabs() {
+  list.setAttribute('aria-orientation', desktopTabs.matches ? 'vertical' : 'horizontal');
+}
+list.setAttribute('role', 'tablist');
+orientTabs();
+desktopTabs.addEventListener('change', orientTabs);
+tabs.forEach((tab, i) => {
+  tab.setAttribute('role', 'tab');
+  panels[i].setAttribute('role', 'tabpanel');
+  panels[i].setAttribute('aria-labelledby', tab.id);
+  tab.addEventListener('click', () => selectTab(i));
+  tab.addEventListener('keydown', event => {
+    const previous = desktopTabs.matches ? 'ArrowUp' : 'ArrowLeft';
+    const next = desktopTabs.matches ? 'ArrowDown' : 'ArrowRight';
+    const choices = { [previous]: (i + tabs.length - 1) % tabs.length, [next]: (i + 1) % tabs.length, Home: 0, End: tabs.length - 1 };
+    if (!Object.hasOwn(choices, event.key)) return;
+    event.preventDefault();
+    selectTab(choices[event.key]);
+    tabs[selected].focus();
+  });
+});
+selectTab(0);
+list.hidden = false;
+showPalette(displayed);
+
+function openDisclosure(hash, focus = false) {
+  const target = document.getElementById(hash.slice(1));
+  if (!(target instanceof HTMLDetailsElement)) return;
+  target.open = true;
+  if (focus) target.querySelector('summary').focus({ preventScroll: true });
+}
+document.querySelectorAll('.service-link').forEach(link => {
+  link.addEventListener('click', event => {
+    if (event.metaKey || event.ctrlKey || event.shiftKey || event.altKey) return;
+    event.preventDefault();
+    if (location.hash !== link.hash) history.pushState(null, '', link.hash);
+    openDisclosure(link.hash, true);
+    document.getElementById(link.hash.slice(1)).scrollIntoView({ block: 'start' });
+  });
+});
+openDisclosure(location.hash);
+window.addEventListener('hashchange', () => openDisclosure(location.hash));
+
+const posterLayers = [
+  { type: 'SolidColor', props: { color: '#ffffff' } },
+  { type: 'ContourLines', props: { levels: 6, lineWidth: 4.3 }, children: [
+    { type: 'FlowingGradient', props: { colorA: '#ffffff', colorB: '#fc9d77', colorC: '#a148c9', colorD: '#d88aad', colorSpace: 'oklab', distortion: .8, seed: 70, speed: .35 } },
+    { type: 'Grid', props: { blendMode: 'multiply', cells: 30, color: '#000000', opacity: .10, thickness: .4 } },
+    { type: 'FilmGrain', props: { strength: .095 } },
+  ] },
+];
+const serviceLayers = [
+  { type: 'Group', children: [
+    { type: 'MultiPointGradient', id: 'mode-colors', props: { ...gradientProps(displayed), positionA: { x: 0, y: 0 }, positionB: { x: .71, y: .06 }, positionC: { x: .26, y: .73 }, positionD: { x: 1, y: 1 } } },
+    { type: 'WaveDistortion', props: { angle: 21, speed: 1, strength: .4 } },
+  ] },
+  { type: 'FilmGrain', props: { strength: .075 } },
+];
+
+function observeShader(canvas, layers) {
+  let instance;
+  let pending = false;
+  let visible = false;
+  let failed = false;
+  const isService = canvas.dataset.shader === 'services';
+  const enabled = () => visible && !document.hidden && !motion.matches;
+
+  async function sync() {
+    if (!enabled()) {
+      instance?.pause();
+      if (isService) settlePalette();
+      return;
+    }
+    if (instance) { instance.resume(); return; }
+    if (pending || failed) return;
+    pending = true;
+    try {
+      const { createShader } = await import('shaders/js');
+      if (!enabled()) return;
+      instance = await createShader(canvas, { components: layers }, {
+        toneMapping: 'aces',
+        disableTelemetry: true,
+        onReady: () => { canvas.dataset.live = ''; },
+        onError: () => { delete canvas.dataset.live; },
+      });
+      if (instance.getFailureReason()) delete canvas.dataset.live;
+      if (isService) {
+        serviceShader = instance;
+        showPalette(displayed);
+      }
+      if (!enabled()) instance.pause();
+    } catch {
+      failed = true;
+      delete canvas.dataset.live;
+    } finally {
+      pending = false;
+    }
+  }
+  const observer = new IntersectionObserver(([entry]) => {
+    visible = entry.isIntersecting;
+    sync();
+  });
+  observer.observe(canvas);
+  motion.addEventListener('change', sync);
+  document.addEventListener('visibilitychange', sync);
+}
+if ('gpu' in navigator && !navigator.connection?.saveData) {
+  observeShader(document.querySelector('[data-shader="poster"]'), posterLayers);
+  observeShader(document.querySelector('[data-shader="services"]'), serviceLayers);
+}
+motion.addEventListener('change', settlePalette);
