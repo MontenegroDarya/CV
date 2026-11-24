@@ -2,10 +2,12 @@
   color-scheme: light;
   --paper: #f7f5ef;
   --poster: #f5f2eb;
+  --poster-ink: #252422;
   --ink: #211c23;
   --muted: #59535a;
   --line: #d5d0ca;
-  --plum: #622987;
+  --accent: #c2253a;
+  --accent-tint: #f2e5e2;
   --display: "Unbounded", system-ui, sans-serif;
   --body: "Geist", system-ui, sans-serif;
   --mono: "Geist Mono", ui-monospace, monospace;

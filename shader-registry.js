@@ -5,11 +5,8 @@ import { componentDefinition as ContourLines } from 'shaders/core/ContourLines';
 import { componentDefinition as FlowingGradient } from 'shaders/core/FlowingGradient';
 import { componentDefinition as Grid } from 'shaders/core/Grid';
 import { componentDefinition as FilmGrain } from 'shaders/core/FilmGrain';
-import { componentDefinition as Group } from 'shaders/core/Group';
-import { componentDefinition as MultiPointGradient } from 'shaders/core/MultiPointGradient';
-import { componentDefinition as WaveDistortion } from 'shaders/core/WaveDistortion';
 
-const definitions = [SolidColor, ContourLines, FlowingGradient, Grid, FilmGrain, Group, MultiPointGradient, WaveDistortion];
+const definitions = [SolidColor, ContourLines, FlowingGradient, Grid, FilmGrain];
 
 const shaderRegistry = Object.fromEntries(definitions.map((def) => [def.name, {
   name: def.name,

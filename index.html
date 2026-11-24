@@ -6,15 +6,15 @@
   <meta name="theme-color" content="#f5f2eb">
   <title>Дарья Монтенегро — PR для ресторанов, моды и культуры</title>
   <meta name="description" content="Дарья Монтенегро. PR для ресторанов, моды и культуры. Работа со СМИ и блогерами, мероприятия и гостевые списки. Проекты и контакты.">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23652b91'/%3E%3Cpath d='M6 23V9h4l6 8 6-8h4v14h-4v-8l-6 8-6-8v8z' fill='white'/%3E%3C/svg%3E">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' rx='8' fill='%23c2253a'/%3E%3Cpath d='M6 23V9h4l6 8 6-8h4v14h-4v-8l-6 8-6-8v8z' fill='white'/%3E%3C/svg%3E">
   <link rel="stylesheet" href="./styles.css">
 </head>
 <body id="top">
   <a class="skip" href="#main">К содержимому</a>
   <header class="masthead">
     <div class="wrap masthead-inner">
-      <a class="brand" href="#top"><span class="brand-mark" aria-hidden="true">дм</span>Дарья Монтенегро</a>
-      <nav aria-label="Разделы сайта"><a href="#work">Работы</a><a href="#skills">Услуги</a><a href="#about">Обо мне</a><a href="#contact">Контакты</a></nav>
+      <a class="brand" href="#top">Дарья Монтенегро</a>
+      <nav aria-label="Разделы сайта"><a href="#work">Проекты и услуги</a><a href="#about">Обо мне</a><a href="#contact">Контакты</a></nav>
       <a class="header-contact" href="https://t.me/D_Montenegro">Telegram <span aria-hidden="true">↗</span></a>
     </div>
   </header>
@@ -38,167 +38,364 @@
 
     <section class="work section-pad" id="work" aria-labelledby="work-heading">
       <div class="wrap">
-        <h2 id="work-heading">Избранные работы</h2>
-        <div class="projects">
+        <h2 id="work-heading">Проекты и услуги</h2>
+        <div id="skills" class="project-controls" hidden>
+          <div class="project-filters" role="group" aria-label="Сфера деятельности">
+            <button type="button" data-filter="events" aria-pressed="true">События</button>
+            <button type="button" data-filter="guests" aria-pressed="false">Гостевые списки</button>
+            <button type="button" data-filter="press" aria-pressed="false">PR и СМИ</button>
+            <button type="button" data-filter="influence" aria-pressed="false">Блогеры</button>
+            <button type="button" data-filter="partners" aria-pressed="false">Партнёрства</button>
+            <button type="button" data-filter="personal" aria-pressed="false">Личный PR</button>
+          </div>
+        </div>
+        <div class="project-list">
           <details class="project" id="work-noa">
-            <summary><span class="category"><i aria-hidden="true"></i>Рестораны</span><span class="project-name">Ресторан НОА</span><span class="contribution">Составляла медиаплан, писала пресс-релизы, работала с блогерами и вела гостевой список.</span><span class="plus" aria-hidden="true"></span></summary>
-            <div class="case-detail"><p class="meta">Июнь — ноябрь 2026</p><div><h3>PR-менеджер, Москва</h3><p>Вела коммуникации ресторана со СМИ и инфлюенсерами. Параллельно работала с проектом «Мята Platinum Событие».</p></div></div>
+            <summary><span class="project-type">Ресторан</span><span class="project-name">Ресторан НОА</span><span class="project-year">2026</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Июнь — ноябрь 2026</p>
+              <div><h3>PR-менеджер, Москва</h3>
+                <p data-area="events">Организовывала мероприятия ресторана и придумывала для них инфоповоды.</p>
+                <p data-area="guests">Составляла гостевые списки и вела работу с гостями мероприятий ресторана.</p>
+                <p data-area="press">Готовила медиаплан ресторана. Писала пресс-релизы, новости и лонгриды для профильных онлайн-изданий.</p>
+                <p data-area="influence">Подбирала инфлюенсеров, вела базу контактов и организовывала платные и бартерные размещения.</p>
+                <p data-area="partners">Готовила и проводила совместные промоакции с партнёрами ресторана.</p>
+              </div>
+            </div>
           </details>
           <details class="project" id="work-uniqlo">
-            <summary><span class="category"><i aria-hidden="true"></i>Мода</span><span class="project-name">UNIQLO <small>Проект RSVP</small></span><span class="contribution">Подбирала блогеров, вела интеграции и анализировала их результаты.</span><span class="plus" aria-hidden="true"></span></summary>
-            <div class="case-detail"><p class="meta">Март — декабрь 2020</p><div><h3>Менеджер по работе с блогерами</h3><p>В команде RSVP отвечала за медиаплан проекта UNIQLO, поиск блогеров и аналитику размещений.</p></div></div>
+            <summary><span class="project-type">Проект RSVP</span><span class="project-name">UNIQLO</span><span class="project-year">2020</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Март — декабрь 2020</p>
+              <div><h3>Менеджер по работе с блогерами в RSVP</h3>
+                <p data-area="influence">Вела проект UNIQLO от медиаплана до итогового отчёта. Подбирала блогеров, придумывала форматы интеграций и сопровождала размещения в Instagram, Telegram, VK и YouTube.</p>
+              </div>
+            </div>
           </details>
           <details class="project" id="work-fest">
-            <summary><span class="category"><i aria-hidden="true"></i>Культура</span><span class="project-name">ДУША Фест</span><span class="contribution">Разрабатывала PR-стратегию фестиваля со старта, работала с партнёрами и СМИ.</span><span class="plus" aria-hidden="true"></span></summary>
-            <div class="case-detail"><p class="meta">Май — октябрь 2024</p><div><h3>Менеджер по маркетингу и PR</h3><p>Занималась партнёрствами и коммуникацией с редакциями, собирала публикации о фестивале.</p></div></div>
+            <summary><span class="project-type">Фестиваль</span><span class="project-name">ДУША Фест</span><span class="project-year">2024</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Май — октябрь 2024</p>
+              <div><h3>Менеджер по маркетингу и PR</h3>
+                <p data-area="events">Участвовала в организации фестиваля с самого старта и координировала работу на площадке.</p>
+                <p data-area="press">Разработала PR-стратегию фестиваля, готовила материалы для редакций и собрала вышедшие публикации после события.</p>
+                <p data-area="influence">Составляла медиаплан для работы с блогерами и сопровождала платные и бартерные размещения.</p>
+                <p data-area="partners">Искала информационных и коммерческих партнёров фестиваля, готовила совместные акции.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-dom-farfora">
+            <summary><span class="project-type">Товары для дома</span><span class="project-name">Дом Фарфора</span><span class="project-year">2024–25</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Октябрь 2024 — сентябрь 2025, затем отдельные проекты</p>
+              <div><h3>Специалист по связям с общественностью, Москва</h3>
+                <p data-area="events">Организовывала мероприятия для бренда и готовила к ним инфоповоды.</p>
+                <p data-area="guests">Вела гостевые списки и сопровождала гостей на мероприятиях бренда.</p>
+                <p data-area="press">Разработала PR-стратегию, готовила материалы для печатных и онлайн-изданий и отслеживала результаты кампаний.</p>
+                <p data-area="influence">Вела базу блогеров, планировала и сопровождала коммерческие и бартерные интеграции.</p>
+                <p data-area="partners">Привлекала партнёров, договаривалась о бартере и проводила совместные промоакции.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-unode50">
+            <summary><span class="project-type">Украшения</span><span class="project-name">UNOde50</span><span class="project-year">2025</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Январь — март 2025</p>
+              <div><h3>PR-специалист, Краснодар</h3>
+                <p data-area="events">Организовывала мероприятия в Краснодаре и координировала работу на площадке.</p>
+                <p data-area="guests">Составляла списки приглашённых и сопровождала гостей во время мероприятий.</p>
+                <p data-area="press">Готовила медиаплан, пресс-релизы и новости. После мероприятий работала с онлайн-изданиями над публикациями.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-karavaev">
+            <summary><span class="project-type">Презентация</span><span class="project-name">Кирилл Караваев × SlovoDna</span><span class="project-year">2025</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Сентябрь — ноябрь 2025</p>
+              <div><h3>PR-специалист, Москва</h3>
+                <p data-area="events">Организовала презентацию книги «Фантазёр» и анонс приложения SDay. Координировала работу команды на площадке.</p>
+                <p data-area="guests">Составила список приглашённых на презентацию «Фантазёра» и анонс SDay, вела работу с гостями.</p>
+                <p data-area="press">Готовила пресс-релизы и новости о презентации. После события работала с онлайн-изданиями над итоговыми материалами.</p>
+                <p data-area="partners">Искала партнёров для презентации книги Кирилла Караваева и анонса приложения SDay.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-rushev">
+            <summary><span class="project-type">Украшения</span><span class="project-name">Rushev</span><span class="project-year">2026</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Июнь — ноябрь 2026</p>
+              <div><h3>PR-специалист, Москва</h3>
+                <p data-area="events">Организовывала мероприятия бренда, определяла цели и критерии оценки каждой активности.</p>
+                <p data-area="guests">Отвечала за гостевые списки и сопровождение приглашённых на мероприятиях.</p>
+                <p data-area="press">Разрабатывала PR-стратегию, определяла KPI и готовила пресс-релизы, новости и материалы для профильных изданий.</p>
+                <p data-area="influence">Составляла медиаплан, подбирала инфлюенсеров и согласовывала платные и бартерные размещения.</p>
+                <p data-area="partners">Искала новых партнёров, договаривалась о бартере и проводила совместные акции с брендами.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-pomme-verte">
+            <summary><span class="project-type">Ресторан</span><span class="project-name">Pomme Verte</span><span class="project-year">2026</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Июль — август 2026</p>
+              <div><h3>PR-менеджер, проектная работа в Москве</h3>
+                <p data-area="events">Организовывала мероприятия ресторана и готовила инфоповоды для их продвижения.</p>
+                <p data-area="guests">Вела гостевые списки и сопровождала приглашённых на мероприятиях.</p>
+                <p data-area="press">Составляла медиаплан и готовила пресс-релизы, новости и лонгриды для профильных онлайн-изданий.</p>
+                <p data-area="influence">Формировала базу блогеров и вела кампании ресторана на платной и бартерной основе.</p>
+                <p data-area="partners">Готовила и реализовывала совместные промоакции ресторана с партнёрами.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-vinovnye">
+            <summary><span class="project-type">Гастробар</span><span class="project-name">Виновные</span><span class="project-year">2026</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Январь — май 2026</p>
+              <div><h3>PR-менеджер, Москва</h3>
+                <p data-area="events">Организовывала дегустации и придумывала инфоповоды к появлению новых позиций в меню.</p>
+                <p data-area="guests">Вела гостевые списки гастробара и формировала базу гастрокритиков и журналистов.</p>
+                <p data-area="press">Работала над концепцией гастробара и PR-стратегией. Готовила материалы к обновлениям меню и выстраивала отношения с гастрожурналистами.</p>
+                <p data-area="influence">Планировала и сопровождала коммерческие и бартерные размещения у лидеров мнений.</p>
+                <p data-area="partners">Привлекала новых партнёров и проводила совместные акции для гастробара.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-dry-wet">
+            <summary><span class="project-type">Бар</span><span class="project-name">Dry &amp; Wet</span><span class="project-year">2025–26</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Октябрь 2025 — май 2026</p>
+              <div><h3>PR-специалист, Москва</h3>
+                <p data-area="events">Организовывала события бара и готовила инфоповоды для их продвижения.</p>
+                <p data-area="guests">Отвечала за работу с приглашёнными гостями на мероприятиях.</p>
+                <p data-area="press">Разрабатывала и реализовывала PR-стратегию, писала материалы для онлайн-СМИ и оценивала результаты кампаний.</p>
+                <p data-area="influence">Выстраивала отношения с блогерами и вела медиаплан платных и бартерных интеграций.</p>
+                <p data-area="partners">Расширяла круг партнёров, договаривалась о бартере и проводила совместные промоакции.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-revlon">
+            <summary><span class="project-type">Красота</span><span class="project-name">Revlon Professional</span><span class="project-year">2025–26</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Апрель 2025 — май 2026</p>
+              <div><h3>PR-агент, Белгород</h3>
+                <p data-area="press">Разрабатывала PR-стратегию, готовила материалы для онлайн-СМИ и составляла отчёты об эффективности кампаний.</p>
+                <p data-area="influence">Формировала базу инфлюенсеров, планировала и сопровождала платные и бартерные размещения.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-revenge">
+            <summary><span class="project-type">Проект</span><span class="project-name">revenge</span><span class="project-year">2025</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Июль — октябрь 2025</p>
+              <div><h3>PR-менеджер</h3>
+                <p data-area="events">Организовывала мероприятие и координировала работу на площадке.</p>
+                <p data-area="guests">Составляла список гостей и отвечала за работу с приглашёнными на мероприятии.</p>
+                <p data-area="influence">Подготовила список блогеров и организовала рассылку для проекта.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-flario">
+            <summary><span class="project-type">Красота</span><span class="project-name">Flario Group</span><span class="project-year">2024–25</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Сентябрь 2024 — июнь 2025</p>
+              <div><h3>Руководитель PR-отдела, Минск</h3>
+                <p data-area="events">Организовывала мероприятия и пресс-туры, оценивала результаты работы PR-отдела.</p>
+                <p data-area="guests">Вела работу с гостями мероприятий бренда.</p>
+                <p data-area="press">Руководила PR-отделом и планировала кампании для Москвы, Минска и регионов. Отвечала за репутацию бренда и коммуникацию в кризисных ситуациях.</p>
+                <p data-area="influence">Развивала базу блогеров и вела кампании с инфлюенсерами на разных рынках.</p>
+                <p data-area="partners">Искала новых партнёров и готовила совместные промоакции.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-deep-inside">
+            <summary><span class="project-type">Выставка</span><span class="project-name">DEEP INSIDE</span><span class="project-year">2024–25</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Октябрь 2024 — январь 2025</p>
+              <div><h3>PR-менеджер, Санкт-Петербург</h3>
+                <p data-area="events">Работала над запуском петербургской выставки после московского проекта и координировала мероприятия на площадке.</p>
+                <p data-area="guests">Вела работу с приглашёнными гостями выставочного проекта.</p>
+                <p data-area="press">Разрабатывала PR-стратегию для петербургской площадки, готовила новости, пресс-релизы и лонгриды для изданий.</p>
+                <p data-area="influence">Формировала базу инфлюенсеров и вела медиаплан размещений для выставки.</p>
+                <p data-area="partners">Искала локальных партнёров для выставки в Санкт-Петербурге, договаривалась о бартере и разрабатывала совместные акции.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-ufashion">
+            <summary><span class="project-type">Мода</span><span class="project-name">U’FASHION</span><span class="project-year">2024</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Апрель — октябрь 2024</p>
+              <div><h3>PR-специалист, Екатеринбург</h3>
+                <p data-area="events">Организовывала пресс-туры и мероприятия проекта, координировала работу на площадке.</p>
+                <p data-area="guests">Отвечала за гостевые списки и сопровождение приглашённых.</p>
+                <p data-area="press">Разрабатывала PR-стратегию, готовила материалы для печатных и онлайн-СМИ, организовывала пресс-туры.</p>
+                <p data-area="influence">Планировала платные и бартерные размещения и формировала круг блогеров для проекта.</p>
+                <p data-area="partners">Искала информационных партнёров и согласовывала бартерные сотрудничества.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-cosmopolitan">
+            <summary><span class="project-type">Редакция</span><span class="project-name">Cosmopolitan</span><span class="project-year">2020–21</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Июнь 2020 — июнь 2021</p>
+              <div><h3>Внештатный автор отдела моды и красоты</h3>
+                <p data-area="press">Писала и редактировала новости, обзоры и лонгриды о моде и красоте. Переводила интервью с английского и составляла контент-план по интересам читателей.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-louder">
+            <summary><span class="project-type">Агентство</span><span class="project-name">Louder</span><span class="project-year">2021</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Май — сентябрь 2021</p>
+              <div><h3>Менеджер по работе с блогерами, Москва</h3>
+                <p data-area="influence">Подбирала блогеров и сообщества, разрабатывала форматы интеграций для Instagram, Telegram, VK и YouTube. Анализировала результаты размещений.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-hype">
+            <summary><span class="project-type">Агентство</span><span class="project-name">Hype Agency</span><span class="project-year">2022–24</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Октябрь 2022 — июль 2024</p>
+              <div><h3>Руководитель PR-департамента, Москва</h3>
+                <p data-area="events">Организовывала мероприятия и оценивала результаты работы PR-департамента.</p>
+                <p data-area="guests">Отвечала за работу с гостями мероприятий агентства.</p>
+                <p data-area="press">Руководила PR-департаментом, привлекала клиентов и выстраивала работу команды. Договаривалась о выходах на радио, телевидении и в YouTube-шоу.</p>
+                <p data-area="influence">Привлекала в агентство блогеров и таланты, планировала и сопровождала коммерческие и бартерные интеграции.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-redline">
+            <summary><span class="project-type">Агентство</span><span class="project-name">Красная Строка</span><span class="project-year">2023–24</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Апрель 2023 — апрель 2024</p>
+              <div><h3>Внештатный PR-специалист, Санкт-Петербург</h3>
+                <p data-area="events">Организовывала мероприятия агентства и координировала работу на площадке. В этот период работала с проектами «Магнат», «Лесной бальзам» и фестивалем «Горизонт».</p>
+                <p data-area="guests">Вела работу с гостями на мероприятиях агентских проектов.</p>
+                <p data-area="press">Работала с проектами «Магнат», «Лесной бальзам» и фестивалем «Горизонт». В круг задач в агентстве входили PR-стратегия, работа со СМИ и анализ кампаний.</p>
+                <p data-area="influence">Формировала базу блогеров и согласовывала количество, частоту, темы и форматы публикаций для проектов агентства.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-pr-code">
+            <summary><span class="project-type">Агентство</span><span class="project-name">PR CODE</span><span class="project-year">2022</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Январь — октябрь 2022</p>
+              <div><h3>PR-специалист</h3>
+                <p data-area="personal">Вела личный PR артистов, экспертов и блогеров. Подбирала рекламные контракты, организовывала эфиры и съёмки, помогала агентству наладить работу этого направления.</p>
+                <p data-area="press">Готовила интервью, пресс-релизы и новости, договаривалась об эфирах на радио и съёмках для ТВ и YouTube.</p>
+                <p data-area="events">Подбирала мероприятия для артистов, организовывала медиаподдержку и аккредитацию журналистов на площадках.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-mert">
+            <summary><span class="project-type">Агентство</span><span class="project-name">Mert PR</span><span class="project-year">2021–22</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Сентябрь 2021 — январь 2022</p>
+              <div><h3>PR-специалист</h3>
+                <p data-area="personal">Сопровождала артистов, экспертов и блогеров. Работала над их публичным образом и репутацией, подбирала рекламные контракты.</p>
+                <p data-area="press">Писала интервью и новости, договаривалась о радиоэфирах и съёмках в телевизионных и YouTube-проектах.</p>
+                <p data-area="events">Подбирала события для артистов и блогеров, работала с аккредитацией и журналистами на концертных площадках.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-myata">
+            <summary><span class="project-type">Лаундж</span><span class="project-name">Мята Platinum Событие</span><span class="project-year">2026</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Июнь — ноябрь 2026</p>
+              <div><h3>Параллельный проект ресторана НОА</h3>
+                <p data-area="press">Работала с «Мята Platinum Событие» параллельно с рестораном НОА. Оба заведения принадлежат одному владельцу.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-core-mio">
+            <summary><span class="project-type">Ресторан</span><span class="project-name">Core Mio</span><span class="project-year">2026</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Июль — август 2026</p>
+              <div><h3>Параллельный проект Pomme Verte</h3>
+                <p data-area="press">Сотрудничала с рестораном Core Mio, пока вела Pomme Verte. Оба ресторана входят в проекты одного владельца.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-dvoika">
+            <summary><span class="project-type">Бар</span><span class="project-name">Шотошная Двойка</span><span class="project-year">2025–26</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Октябрь 2025 — май 2026</p>
+              <div><h3>Параллельный проект Dry &amp; Wet</h3>
+                <p data-area="press">Работала с «Шотошной Двойкой» параллельно с Dry &amp; Wet. Оба бара принадлежат одному владельцу.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-magnat">
+            <summary><span class="project-type">Проект РА «Красная Строка»</span><span class="project-name">Магнат</span><span class="project-year">2023–24</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Апрель 2023 — апрель 2024</p>
+              <div><h3>Внештатный PR-специалист агентства</h3>
+                <p data-area="press">Работала над проектом «Магнат» в команде «Красной Строки». В агентстве отвечала за PR-планы, материалы для онлайн-СМИ и взаимодействие с блогерами.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-lesnoy">
+            <summary><span class="project-type">Проект РА «Красная Строка»</span><span class="project-name">Лесной бальзам</span><span class="project-year">2023–24</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Апрель 2023 — апрель 2024</p>
+              <div><h3>Внештатный PR-специалист агентства</h3>
+                <p data-area="press">Сопровождала проект «Лесной бальзам» в составе «Красной Строки». В круг задач по проектам агентства входили медиапланирование, работа с редакциями и инфлюенсерами.</p>
+              </div>
+            </div>
+          </details>
+          <details class="project" id="work-horizon">
+            <summary><span class="project-type">Проект РА «Красная Строка»</span><span class="project-name">Фестиваль «Горизонт»</span><span class="project-year">2023–24</span><span class="plus" aria-hidden="true"></span></summary>
+            <div class="case-detail">
+              <p class="case-period">Апрель 2023 — апрель 2024</p>
+              <div><h3>Внештатный PR-специалист агентства</h3>
+                <p data-area="press">Работала с фестивалем в команде «Красной Строки». В агентстве занималась PR-стратегией, коммуникациями со СМИ и сопровождением мероприятий.</p>
+              </div>
+            </div>
           </details>
         </div>
+        <div class="list-footer" hidden><span class="project-count" role="status"></span><button class="more-projects" type="button"></button></div>
       </div>
-    </section>
-
-    <section class="services section-pad" id="skills" aria-labelledby="services-heading">
-      <canvas style="width:100%;height:100%" data-shader="services" aria-hidden="true"></canvas>
-      <div class="wrap">
-        <h2 id="services-heading">Чем могу помочь</h2>
-        <div class="service-layout">
-          <div class="modes" hidden aria-label="Направления PR">
-            <button id="tab-media" aria-controls="panel-media">СМИ</button>
-            <button id="tab-bloggers" aria-controls="panel-bloggers">Блогеры</button>
-            <button id="tab-events" aria-controls="panel-events">События</button>
-          </div>
-          <div class="panels">
-            <div class="panel" id="panel-media"><h3>Работа с редакциями</h3><p>Составляю медиаплан, нахожу инфоповоды и пишу пресс-релизы. Договариваюсь с изданиями и собираю вышедшие публикации.</p><a class="service-link" href="#work-noa">Посмотреть проект НОА <span aria-hidden="true">↗</span></a></div>
-            <div class="panel" id="panel-bloggers"><h3>Интеграции с блогерами</h3><p>Подбираю авторов под задачу бренда, договариваюсь о формате и бартере. Сопровождаю выход материалов и анализирую размещения.</p><a class="service-link" href="#work-uniqlo">Посмотреть проект UNIQLO <span aria-hidden="true">↗</span></a></div>
-            <div class="panel" id="panel-events"><h3>Коммуникации для событий</h3><p>Готовлю анонсы, работаю с партнёрами и СМИ. Веду гостевые списки, организую пресс-туры и собираю публикации после события.</p><a class="service-link" href="#work-fest">Посмотреть проект ДУША Фест <span aria-hidden="true">↗</span></a></div>
-          </div>
-        </div>
-      </div>
+      <section class="client-strip" id="brands-heading" aria-label="Логотипы клиентов и команд">
+        <div class="logo-window"><div class="logo-track"><ul class="logo-group">
+          <li><a href="#work-noa"><img src="./logos/food-noa.webp" alt="Ресторан НОА"></a></li>
+          <li><a href="#work-uniqlo"><img src="./logos/style-uniqlo.svg" alt="UNIQLO"></a></li>
+          <li><a href="#work-fest"><img src="./logos/food-dusha.webp" alt="ДУША Фест"></a></li>
+          <li><a href="#work-cosmopolitan"><img src="./logos/media-cosmopolitan.svg" alt="Cosmopolitan"></a></li>
+          <li><a href="#work-core-mio"><img src="./logos/core-mio.svg" alt="Core Mio"></a></li>
+          <li><a href="#work-dom-farfora"><img src="./logos/style-dom-farfora.svg" alt="Дом Фарфора"></a></li>
+          <li><a href="#work-louder"><img src="./logos/media-louder.svg" alt="Louder"></a></li>
+          <li><a href="#work-vinovnye"><img src="./logos/food-vinovnye.svg" alt="Виновные"></a></li>
+          <li><a href="#work-rushev"><img src="./logos/style-rushev.webp" alt="Rushev"></a></li>
+          <li><a href="#work-dry-wet"><img src="./logos/food-drywet.svg" alt="Dry &amp; Wet"></a></li>
+          <li><a href="#work-hype"><img src="./logos/media-hype-agency.svg" alt="Hype Agency"></a></li>
+          <li><a href="#work-myata"><img src="./logos/food-myata.webp" alt="Мята Platinum Событие"></a></li>
+          <li><a href="#work-lesnoy"><img src="./logos/media-lesnoy-balzam.webp" alt="Лесной бальзам"></a></li>
+          <li><a href="#work-karavaev"><img src="./logos/food-slovodna.webp" alt="Кирилл Караваев × SlovoDna"></a></li>
+          <li><a href="#work-magnat"><img src="./logos/media-magnat.webp" alt="Магнат"></a></li>
+          <li><a href="#work-dvoika"><img src="./logos/food-dvoyka.webp" alt="Шотошная Двойка"></a></li>
+          <li><a href="#work-uniqlo"><img src="./logos/media-rsvp.webp" alt="RSVP"></a></li>
+          <li><a href="#work-deep-inside"><img src="./logos/style-deep-inside.webp" alt="DEEP INSIDE"></a></li>
+          <li><a href="#work-flario"><img src="./logos/style-flario.webp" alt="Flario Group"></a></li>
+          <li><a href="#work-pomme-verte"><img src="./logos/style-pomme-verte.svg" alt="Pomme Verte"></a></li>
+          <li><a href="#work-revlon"><img src="./logos/style-revlon.svg" alt="Revlon Professional"></a></li>
+          <li><a href="#work-ufashion"><img src="./logos/style-ufashion.svg" alt="U’FASHION"></a></li>
+          <li><a href="#work-unode50"><img src="./logos/style-unode50.svg" alt="UNOde50"></a></li>
+        </ul></div></div>
+      </section>
     </section>
 
     <section class="about section-pad" id="about" aria-labelledby="about-heading">
       <div class="wrap">
         <div class="bio">
-          <figure><img src="./photos/portrait.jpg" alt="Дарья Монтенегро" width="591" height="1024" loading="lazy"></figure>
+          <figure><img src="./photos/portrait.jpg" alt="Дарья Монтенегро" width="1121" height="1403" loading="lazy"></figure>
           <div class="bio-text"><p class="eyebrow"><i aria-hidden="true"></i> Обо мне</p><h2 id="about-heading">Дарья<br>Монтенегро</h2><p class="bio-lead">Работаю в PR с 2020 года.</p><p>Писала о моде и красоте для Cosmopolitan, работала с блогерами для UNIQLO в команде RSVP. Руководила PR-отделами в Hype Agency и Flario Group.</p><p>В ресторанных проектах веду медиаплан и работу со СМИ, приглашаю блогеров и собираю гостей на события.</p></div>
         </div>
-        <details class="cv" id="experience">
-          <summary><span>Опыт и инструменты</span><span class="meta">Полное CV</span><span class="plus" aria-hidden="true"></span></summary>
-          <ol class="jobs">
-            <li class="job">
-              <p class="job__when">с июня по ноябрь 2026</p>
-              <div class="job__who"><h3>Ресторан НОА</h3><p class="job__role">PR-менеджер, Москва</p></div>
-              <p class="job__what">Медиаплан, пресс-релизы, инфлюенсеры и guest management под ключ. Параллельно вела проект «Мята Platinum Событие».</p>
-            </li>
-            <li class="job">
-              <p class="job__when">с июня по ноябрь 2026</p>
-              <div class="job__who"><h3>Rushev</h3><p class="job__role">PR-специалист, Москва</p></div>
-              <p class="job__what">PR-стратегия, цели и KPI для каждой активности, бартер и мероприятия.</p>
-            </li>
-            <li class="job">
-              <p class="job__when">с июля по август 2026</p>
-              <div class="job__who"><h3>Pomme Verte</h3><p class="job__role">PR-менеджер, проектная работа</p></div>
-              <p class="job__what">Медиаплан, инфлюенсеры, мероприятия, guest management.</p>
-            </li>
-            <li class="job">
-              <p class="job__when">с января по май 2026</p>
-              <div class="job__who"><h3>Гастробар «Виновные»</h3><p class="job__role">PR-менеджер</p></div>
-              <p class="job__what">Концепт, инфоповоды к запускам, база гастрокритиков, дегустации.</p>
-            </li>
-            <li class="job">
-              <p class="job__when">с октября 2025 по май 2026</p>
-              <div class="job__who"><h3>Dry&amp;Wet</h3><p class="job__role">PR-специалист, Москва</p></div>
-              <p class="job__what">PR-стратегия, медиа и лидеры мнений. Параллельно вела проект «Шотошная Двойка».</p>
-            </li>
-            <li class="job">
-              <p class="job__when">с апреля 2025 по май 2026</p>
-              <div class="job__who"><h3>Revlon Professional</h3><p class="job__role">PR-агент, Белгород</p></div>
-              <p class="job__what">PR-стратегия, отчётность, инфлюенс-маркетинг.</p>
-            </li>
-            <li class="job">
-              <p class="job__when">с сентября по ноябрь 2025</p>
-              <div class="job__who"><h3>Kirill Karavaev x SlovoDna</h3><p class="job__role">PR-специалист</p></div>
-              <p class="job__what">Презентация книги «Фантазёр» и анонс приложения SDay: мероприятие и guest management.</p>
-            </li>
-            <li class="job">
-              <p class="job__when">с июля по октябрь 2025</p>
-              <div class="job__who"><h3>revenge</h3><p class="job__role">PR-менеджер</p></div>
-              <p class="job__what">Событие, guest management, рассылка по блогерам.</p>
-            </li>
-            <li class="job">
-              <p class="job__when">с октября 2024 по сентябрь 2025</p>
-              <div class="job__who"><h3>Дом Фарфора</h3><p class="job__role">Специалист по связям с общественностью, Москва</p></div>
-              <p class="job__what">PR-стратегия, СМИ, блогеры, бартер. Сейчас эпизодическое сотрудничество.</p>
-            </li>
-            <li class="job">
-              <p class="job__when">с сентября 2024 по июнь 2025</p>
-              <div class="job__who"><h3>Flario Group</h3><p class="job__role">Руководитель PR-отдела, Минск</p></div>
-              <p class="job__what">Стратегия для Москвы, Минска и регионов, найм в команду, кризис-менеджмент.</p>
-            </li>
-            <li class="job">
-              <p class="job__when">с января по март 2025</p>
-              <div class="job__who"><h3>UNOde50</h3><p class="job__role">PR-специалист, Краснодар</p></div>
-              <p class="job__what">Мероприятия и guest management.</p>
-            </li>
-            <li class="job">
-              <p class="job__when">с октября 2024 по январь 2025</p>
-              <div class="job__who"><h3>DEEP INSIDE</h3><p class="job__role">PR-менеджер, Санкт-Петербург</p></div>
-              <p class="job__what">Организация выставки в Санкт-Петербурге, партнёры, кросс-промо.</p>
-            </li>
-            <li class="job">
-              <p class="job__when">с апреля по октябрь 2024</p>
-              <div class="job__who"><h3>U’FASHION</h3><p class="job__role">PR-специалист, Екатеринбург</p></div>
-              <p class="job__what">PR-стратегия, пресс-туры, информационное партнёрство.</p>
-            </li>
-            <li class="job">
-              <p class="job__when">с мая по октябрь 2024</p>
-              <div class="job__who"><h3>ДУША Фест</h3><p class="job__role">Менеджер по маркетингу и PR</p></div>
-              <p class="job__what">PR-стратегия фестиваля со старта: партнёры, СМИ, пресс-клиппинг.</p>
-            </li>
-            <li class="job">
-              <p class="job__when">с октября 2022 по июль 2024</p>
-              <div class="job__who"><h3>Hype Agency</h3><p class="job__role">Руководитель PR-департамента, Москва</p></div>
-              <p class="job__what">Новый бизнес и привлечение клиентов, хантинг блогеров, радио, ТВ и YouTube.</p>
-            </li>
-            <li class="job">
-              <p class="job__when">с апреля 2023 по апрель 2024</p>
-              <div class="job__who"><h3>Красная Строка, РА</h3><p class="job__role">Внештатный PR-специалист, Санкт-Петербург</p></div>
-              <p class="job__what">Проекты: Магнат, Лесной бальзам, фестиваль «Горизонт».</p>
-            </li>
-            <li class="job">
-              <p class="job__when">с января по октябрь 2022</p>
-              <div class="job__who"><h3>PR CODE</h3><p class="job__role">PR-специалист</p></div>
-              <p class="job__what">Личный PR артистов, экспертов и блогеров.</p>
-            </li>
-            <li class="job">
-              <p class="job__when">с сентября 2021 по январь 2022</p>
-              <div class="job__who"><h3>Mert PR</h3><p class="job__role">PR-специалист</p></div>
-              <p class="job__what">Личный PR артистов, экспертов и блогеров.</p>
-            </li>
-            <li class="job">
-              <p class="job__when">с мая по сентябрь 2021</p>
-              <div class="job__who"><h3>Louder</h3><p class="job__role">Менеджер по работе с блогерами, Москва</p></div>
-              <p class="job__what">Начинала стажёром, перешла в штат. Интеграции в Instagram, Telegram, VK, YouTube.</p>
-            </li>
-            <li class="job">
-              <p class="job__when">с июня 2020 по июнь 2021</p>
-              <div class="job__who"><h3>Cosmopolitan</h3><p class="job__role">Автор fashion- и beauty-статей, внештатно</p></div>
-              <p class="job__what">Лонгриды, новости, обзоры, контент-план.</p>
-            </li>
-            <li class="job">
-              <p class="job__when">с марта по декабрь 2020</p>
-              <div class="job__who"><h3>RSVP, проект UNIQLO</h3><p class="job__role">Менеджер по работе с блогерами</p></div>
-              <p class="job__what">Медиаплан, поиск блогеров, интеграции, аналитика.</p>
-            </li>
-          </ol>
-          <div class="tools"><h3>Инструменты</h3><p>1С, WordPress, Яндекс.Вордстат, Grafana, фотобанки Getty и Shutterstock, Яндекс.Дзен, Instagram, Telegram, VK и YouTube.</p></div>
-        </details>
       </div>
     </section>
 
-    <footer class="contact" id="contact">
+    <footer class="contact" id="contact" aria-labelledby="contact-title">
+      <div class="sunrise-art" aria-hidden="true"><canvas data-shader="sunrise"></canvas></div>
       <div class="wrap">
         <p class="eyebrow"><i aria-hidden="true"></i> Контакты</p>
-        <h2>Обсудим ваш проект?</h2>
+        <h2 id="contact-title">Обсудим<br>ваш проект?</h2>
         <div class="contact-links"><a class="button" href="https://t.me/D_Montenegro">Обсудить проект <span aria-hidden="true">↗</span></a><a href="mailto:d-montenegro@bk.ru">d-montenegro@bk.ru</a><a href="tel:+79035827497">+7 (903) 582-74-97</a></div>
         <div class="signoff"><span>Дарья Монтенегро</span><a href="#top">Наверх ↑</a></div>
       </div>
