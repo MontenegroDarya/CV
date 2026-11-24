@@ -104,12 +104,12 @@ contact.addEventListener('pointerleave', () => {
   contact.style.removeProperty('--sun-y');
 });
 
-function observeShader(canvas, layers) {
+function observeShader(canvas, layers, { respectReducedMotion = true } = {}) {
   let instance;
   let pending = false;
   let visible = false;
   let failed = false;
-  const enabled = () => visible && !document.hidden && !motion.matches;
+  const enabled = () => visible && !document.hidden && !(respectReducedMotion && motion.matches);
 
   async function sync() {
     if (!enabled()) {
@@ -142,10 +142,10 @@ function observeShader(canvas, layers) {
     sync();
   });
   observer.observe(canvas);
-  motion.addEventListener('change', sync);
+  if (respectReducedMotion) motion.addEventListener('change', sync);
   document.addEventListener('visibilitychange', sync);
 }
-if ('gpu' in navigator && !navigator.connection?.saveData) {
-  observeShader(document.querySelector('[data-shader="poster"]'), posterLayers);
-  observeShader(contact.querySelector('canvas'), sunriseLayers);
+if ('gpu' in navigator) {
+  observeShader(document.querySelector('[data-shader="poster"]'), posterLayers, { respectReducedMotion: false });
+  if (!navigator.connection?.saveData) observeShader(contact.querySelector('canvas'), sunriseLayers);
 }

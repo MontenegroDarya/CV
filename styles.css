@@ -166,7 +166,6 @@ summary:hover .plus, .project[open] .plus { background: var(--ink); color: var(-
   @keyframes appear { from { opacity: 0; transform: translateY(6px); } }
 }
 @media (prefers-reduced-motion: reduce) {
-  canvas[data-shader] { visibility: hidden; }
-  .poster-art:has(canvas[data-live])::before { visibility: visible; }
+  .sunrise-art canvas { visibility: hidden; }
   *, *::before, *::after { transition-duration: 0s !important; }
 }
