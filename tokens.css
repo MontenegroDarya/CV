@@ -1,14 +1,16 @@
 :root {
   color-scheme: light;
-  --paper: #f7f5ef;
-  --poster: #f5f2eb;
+  --paper: #fffefa;
+  --sheet: #fbfaf5;
+  --grain: #746b5d09;
+  --poster: #fffefa;
   --poster-ink: #252422;
-  --ink: #211c23;
+  --ink: #1d1d1c;
   --muted: #59535a;
   --line: #d5d0ca;
-  --accent: #c2253a;
+  --accent: #ae221c;
   --accent-tint: #f2e5e2;
-  --display: "Unbounded", system-ui, sans-serif;
+  --display: "Geist", system-ui, sans-serif;
   --body: "Geist", system-ui, sans-serif;
   --mono: "Geist Mono", ui-monospace, monospace;
   --gutter: clamp(40px, 4.4vw, 64px);
