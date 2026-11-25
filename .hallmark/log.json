@@ -1,0 +1,34 @@
+[
+ {
+  "mode": "redesign",
+  "depth": "full",
+  "scope": "page",
+  "shape": "Feature Stack",
+  "theme": "specimen",
+  "axes": "light/high-contrast-serif/warm",
+  "hero": "Ledge",
+  "nav": "masthead",
+  "footer": "contact mast",
+  "imagery": "photographs",
+  "photos": [
+   "cover.png",
+   "about.png"
+  ],
+  "entry": "cover",
+  "fingerprint": "studio portrait and signed serif name",
+  "sections": [
+   "cover",
+   "profile",
+   "case index",
+   "expertise",
+   "services",
+   "formats",
+   "process",
+   "contact"
+  ],
+  "signature": "signed serif name beside the seated studio portrait",
+  "waived": [],
+  "prompt": "Vintage magazine PR portfolio in black, white and red",
+  "date": "2026-11-25"
+ }
+]

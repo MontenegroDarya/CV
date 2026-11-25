@@ -1,16 +1,20 @@
 :root {
   color-scheme: light;
-  --paper: #fffefa;
-  --sheet: #fbfaf5;
+  --paper: #f6f4ef;
+  --sheet: #edeae3;
   --grain: #746b5d09;
-  --poster: #fffefa;
+  --poster: #f6f4ef;
   --poster-ink: #252422;
-  --ink: #1d1d1c;
+  --ink: #201f1e;
   --muted: #59535a;
-  --line: #d5d0ca;
-  --accent: #ae221c;
+  --line: #cbc7bf;
+  --accent: #ab2029;
   --accent-tint: #f2e5e2;
-  --display: "Geist", system-ui, sans-serif;
+  --display: "Times New Roman", "Liberation Serif", Georgia, serif;
+  --clear: transparent;
+  --texture-opacity: .038;
+  --on-dark: #f6f4ef;
+  --dark-rule: #625e58;
   --body: "Geist", system-ui, sans-serif;
   --mono: "Geist Mono", ui-monospace, monospace;
   --gutter: clamp(40px, 4.4vw, 64px);
