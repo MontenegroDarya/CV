@@ -19,6 +19,9 @@
   --mono: "Geist Mono", ui-monospace, monospace;
   --gutter: clamp(40px, 4.4vw, 64px);
   --section-space: clamp(72px, 7.5vw, 120px);
+  --ease-out: cubic-bezier(.23, 1, .32, 1);
+  --dur-micro: 120ms;
+  --dur-short: 220ms;
 }
 @media (max-width: 600px) {
   :root { --gutter: 20px; --section-space: 56px; }

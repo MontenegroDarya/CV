@@ -106,15 +106,12 @@ details[open] .project-name { color: var(--accent); }
 .service h3 { max-width: 19ch; }
 .service a { display: inline-block; margin-top: 16px; }
 .scope { margin-top: 16px; }
-.scope summary, .agency-file > summary { text-decoration: underline; text-underline-offset: .25em; }
+.scope summary { text-decoration: underline; text-underline-offset: .25em; }
 .scope ul, .case-detail ul { padding-left: 1.25em; }
 .scope li + li { margin-top: 4px; }
 .essay-row, .featured { padding-block: 20px; border-top: 1px solid var(--line); }
 .essay-row { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.4fr); gap: 24px; }
-.essay-row h3, .featured h3, .principles-title { font-size: clamp(1.4rem,2.3vw,2.2rem); line-height: 1.12; }
-.principles-title, .agency-file { margin-block: 24px 12px; }
-.agency-case { margin-top: 12px; border-bottom: 1px solid var(--line); }
-.agency-case summary { display: flex; flex-wrap: wrap; align-items: baseline; gap: 12px; padding-block: 8px; }
+.essay-row h3, .featured h3 { font-size: clamp(1.4rem,2.3vw,2.2rem); line-height: 1.12; }
 #work-heading + p { margin-top: 20px; }
 .featured-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 6%; margin: 40px 0 var(--section-space); }
 .project-note > summary { display: inline-block; margin-block: 12px; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .16em; }
@@ -141,8 +138,6 @@ details[open] .project-name { color: var(--accent); }
   bottom: 0;
   border-bottom: 1px solid var(--ink);
 }
-.brand { display: inline-flex; align-items: center; gap: 16px; }
-.monogram { font: italic 400 3.3rem/.9 var(--display); letter-spacing: -.13em; color: var(--accent); padding-right: .12em; }
 .brand .brand-type { color: var(--ink); font-size: .94rem; font-weight: 550; line-height: 1.25; }
 .brand-type small { display: block; font-size: .72rem; color: var(--muted); font-weight: 400; letter-spacing: 0; }
 .masthead nav { gap: clamp(16px, 2.4vw, 40px); }
@@ -182,8 +177,6 @@ details[open] .project-name { color: var(--accent); }
   .masthead nav { gap: 16px; }
   .cover { min-height: auto; padding-block: 52px; }
   .masthead .brand-type { font-size: .82rem; }
-  .monogram { font-size: 2.8rem; }
-  .brand { gap: 8px; }
 }
 @media (max-width: 600px) {
   .masthead-inner { padding-block: 12px 4px; row-gap: 4px; }
@@ -191,7 +184,8 @@ details[open] .project-name { color: var(--accent); }
   .cover { grid-template-columns: minmax(0, 1fr); gap: 0; padding-block: 32px; }
   .cover-copy { display: contents; }
   .cover-title { grid-row: 1; z-index: 1; }
-  .cover h1 { font-size: clamp(60px, 16.8vw, 99px); }
+  .cover h1 { font-size: clamp(36px, 13vw, 78px); }
+  .cover h1 span { white-space: nowrap; }
   .cover .flourish { width: 42%; right: -5%; }
   .cover-photo { grid-row: 2; margin: 20px 1.5% 0 auto; width: 64%; max-width: 300px; }
   .specialty { margin: 16px 0; font-size: 1.15rem; }
@@ -208,14 +202,21 @@ h2, .editorial h2, #work-heading, .contact h2 {
 .bio figure::after { content: ""; position: absolute; inset: 12px -12px -12px 12px; border: 1px solid var(--line); z-index: -1; }
 .bio-text { max-width: 61ch; }
 .bio-text > h2 + p { font-size: clamp(1.12rem, 1.55vw, 1.5rem); line-height: 1.48; letter-spacing: -.025em; margin-top: 28px; }
-.bio-story { margin-block: 24px; }
-.bio-story summary, .scope summary, .agency-file > summary {
+.scope summary {
   display: inline-flex; align-items: center; gap: 12px; min-height: 44px;
   color: var(--accent); text-decoration: underline; text-underline-offset: .24em;
 }
-.bio-story > p, .scope ul { margin-block: 12px; }
-.bio-story summary::before, .scope summary::before, .agency-file > summary::before { content: "+"; font-size: 1.35rem; text-decoration: none; }
-.bio-story[open] > summary::before, .scope[open] > summary::before, .agency-file[open] > summary::before { content: "−"; }
+.scope ul { margin-block: 12px; }
+.scope > summary::before {
+  content: "";
+  width: .55em;
+  height: .55em;
+  flex: none;
+  border-right: 2px solid currentColor;
+  border-bottom: 2px solid currentColor;
+  transform: translateY(-.13em) rotate(45deg);
+}
+.scope[open] > summary::before { transform: translateY(.13em) rotate(225deg); }
 .bio-text .brand-line { font-size: .875rem; line-height: 1.7; border-top: 1px solid var(--line); padding-top: 16px; color: var(--muted); }
 .work { background: var(--sheet); }
 #work-heading + p { max-width: 61ch; margin-top: 24px; }
@@ -235,7 +236,7 @@ h2, .editorial h2, #work-heading, .contact h2 {
 .project-story .case-period { margin-block: 16px; }
 .project-story .case-detail { padding: 0; }
 .client-strip { margin-top: clamp(48px, 5vw, 80px); }
-.client-strip h3, .principles-title { font: 400 clamp(2rem, 3.2vw, 3.2rem)/1.06 var(--display); letter-spacing: -.04em; }
+.client-strip h3 { font: 400 clamp(2rem, 3.2vw, 3.2rem)/1.06 var(--display); letter-spacing: -.04em; }
 .logo-group { gap: 0; border-top: 1px solid var(--line); }
 .logo-group li { height: 76px; border-bottom: 1px solid var(--line); }
 .logo-group img { max-width: 74%; max-height: 32px; }
@@ -244,10 +245,10 @@ h2, .editorial h2, #work-heading, .contact h2 {
 .editorial-body { min-width: 0; width: 100%; margin: 0; }
 .editorial-body > p:first-child { font-size: clamp(1.1rem, 1.6vw, 1.45rem); line-height: 1.45; letter-spacing: -.025em; }
 .service, .essay-row { display: block; padding-block: 24px; }
+#process .essay-row:first-child { border-top: 0; }
 .service h3, .essay-row h3 { max-width: none; font: 400 clamp(1.7rem, 2.6vw, 2.7rem)/1.1 var(--display); letter-spacing: -.036em; margin-bottom: 12px; }
 .scope { margin-top: 4px; }
-.service .case-detail, .agency-case .case-detail { display: block; padding: 0 0 16px; }
-.agency-case .case-period { margin-block: 16px; }
+.service .case-detail { display: block; padding: 0 0 16px; }
 .contact { background: var(--ink); color: var(--on-dark); }
 .contact .wrap { display: grid; grid-template-columns: minmax(0, 1.2fr) minmax(0, 1fr); column-gap: 6%; }
 .contact h2 { font-size: clamp(4rem, 8vw, 8rem); align-self: center; }
@@ -278,3 +279,21 @@ h2, .editorial h2, #work-heading, .contact h2 {
 }
 
 h3 { text-wrap: balance; overflow-wrap: break-word; min-width: 0; }
+
+@media (prefers-reduced-motion: no-preference) {
+  .button { transition: transform var(--dur-micro) var(--ease-out); }
+  .button:active { transform: scale(.97); }
+
+  .scope > summary::before {
+    transition: transform var(--dur-short) var(--ease-out);
+  }
+  .featured .toggle-mark::after {
+    transition: transform var(--dur-short) var(--ease-out),
+                opacity var(--dur-micro) var(--ease-out);
+  }
+  .featured[open] .toggle-mark::after {
+    display: block;
+    transform: rotate(0);
+    opacity: 0;
+  }
+}
