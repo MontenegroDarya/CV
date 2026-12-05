@@ -109,17 +109,15 @@ details[open] .project-name { color: var(--accent); }
 .scope summary { text-decoration: underline; text-underline-offset: .25em; }
 .scope ul, .case-detail ul { padding-left: 1.25em; }
 .scope li + li { margin-top: 4px; }
-.essay-row, .featured { padding-block: 20px; border-top: 1px solid var(--line); }
-.essay-row { display: grid; grid-template-columns: minmax(0,1fr) minmax(0,1.4fr); gap: 24px; }
-.essay-row h3, .featured h3 { font-size: clamp(1.4rem,2.3vw,2.2rem); line-height: 1.12; }
+.featured { padding-block: 20px; border-top: 1px solid var(--line); }
+.featured h3 { font-size: clamp(1.4rem,2.3vw,2.2rem); line-height: 1.12; }
 #work-heading + p { margin-top: 20px; }
 .featured-list { display: grid; grid-template-columns: repeat(2,minmax(0,1fr)); gap: 0 6%; margin: 40px 0 var(--section-space); }
 .project-note > summary { display: inline-block; margin-block: 12px; text-decoration: underline; text-decoration-thickness: 1px; text-underline-offset: .16em; }
 .disciplines { margin-block: 8px 16px; }
 .featured p { max-width: 48ch; }
 @media (max-width: 650px) {
-  .essay-row, .featured-list { display: block; }
-  .essay-row h3 { margin-bottom: 12px; }
+  .featured-list { display: block; }
   .cover-intro { margin: 0; }
   .brand span { display: block; }
 }
@@ -244,9 +242,8 @@ h2, .editorial h2, #work-heading, .contact h2 {
 .editorial h2 { font-size: clamp(3rem, 4.9vw, 5.2rem); }
 .editorial-body { min-width: 0; width: 100%; margin: 0; }
 .editorial-body > p:first-child { font-size: clamp(1.1rem, 1.6vw, 1.45rem); line-height: 1.45; letter-spacing: -.025em; }
-.service, .essay-row { display: block; padding-block: 24px; }
-#process .essay-row:first-child { border-top: 0; }
-.service h3, .essay-row h3 { max-width: none; font: 400 clamp(1.7rem, 2.6vw, 2.7rem)/1.1 var(--display); letter-spacing: -.036em; margin-bottom: 12px; }
+.service { display: block; padding-block: 24px; }
+.service h3 { max-width: none; font: 400 clamp(1.7rem, 2.6vw, 2.7rem)/1.1 var(--display); letter-spacing: -.036em; margin-bottom: 12px; }
 .scope { margin-top: 4px; }
 .service .case-detail { display: block; padding: 0 0 16px; }
 .contact { background: var(--ink); color: var(--on-dark); }
